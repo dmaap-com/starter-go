@@ -1,0 +1,5 @@
+/starter-go
+/starter-go.exe
+/out
+.env
+.DS_Store
