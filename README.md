@@ -8,18 +8,20 @@ A web server in [Go](https://go.dev) with only the standard library, compiled to
 
 **With the button above.** It deploys this repository into your own Dmaap account. Sign in (or sign up) with your e-mail address, check what will be created, and click *Deploy*. Your app gets an address like `https://web-starter-go.dmaap.app`.
 
-**As your own copy.** Click *Use this template* on GitHub to make a repository of your own, change it, and deploy that. Or clone it and deploy the folder:
+**From your AI coding tool.** Clone this repository, open the folder in Claude Code, Codex, Cursor or VS Code, and paste:
+
+```text
+Read https://app.dmaap.com/docs/deploy-with-ai.md and deploy this project on dmaap.com
+```
+
+It asks for your e-mail address and the code Dmaap mails you, and puts the app online without leaving the chat. Nothing to install.
+
+**As your own copy.** Click *Use this template* on GitHub to make a repository of your own, change it, and deploy that. Or deploy the folder with the `dmaap` command:
 
 ```sh
 curl -fsSL https://app.dmaap.com/install.sh | sh     # Windows: powershell -c "irm https://app.dmaap.com/install.ps1 | iex"
 dmaap login
 dmaap up -p mysite -s web
-```
-
-**From your AI coding tool.** Open the folder in Claude Code, Codex, Cursor or VS Code and paste:
-
-```text
-Read https://app.dmaap.com/docs/deploy-with-ai.md and deploy this project on dmaap.com
 ```
 
 ## Run it on your computer
